@@ -1,0 +1,84 @@
+/* ===== Global Styles ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1, #fbc2eb);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #333;
+    text-align: center;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== Logo ===== */
+img.logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+/* ===== Buttons ===== */
+a.button1 {
+    display: block;
+    width: 250px;
+    padding: 12px;
+    margin: 10px;
+    background: linear-gradient(45deg, #4caf50, #81c784);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.4s;
+}
+
+a.button1:hover {
+    background: linear-gradient(45deg, #45a049, #66bb6a);
+}
+
+a.logout {
+    background: linear-gradient(45deg, #f44336, #e57373);
+}
+
+a.logout:hover {
+    background: linear-gradient(45deg, #d32f2f, #ef5350);
+}
+
+/* ===== Ticket Card ===== */
+.ticket-card {
+    background: #2c3e50; /* solid color */
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    max-width: 380px;
+    text-align: center;
+    color: #fff;
+}
+
+.ticket-card h2 {
+    margin: 10px 0;
+    font-size: 24px;
+}
+
+.ticket-card p {
+    margin: 6px 0;
+    font-size: 16px;
+}
+
+.ticket-code {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 1.2px;
+    color: #ffec99;
+}
+
+    
